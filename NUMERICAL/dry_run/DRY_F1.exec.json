@@ -1,0 +1,4 @@
+{"job": "DRY_F1", "case": "F1", "extra_args": "--dry", "source": "flatcount.py", "source_sha256": "ca75a9a3a34f56afb7ab063acfa7452eaec6ef88fece7901cce6e135fca6ca7b",
+ "interpreter": "/usr/bin/python3.14 -I", "host": "mac-studio-linux-research", "stage": "/home/parallels/claude-flat-slice-20261114T055249Z",
+ "start_utc": "2026-11-14T06:39:36Z", "end_utc": "2026-11-14T06:39:36Z", "exit_code": 0, "elapsed_s": 0.126,
+ "label": "FLOAT EXPLORATORY"}

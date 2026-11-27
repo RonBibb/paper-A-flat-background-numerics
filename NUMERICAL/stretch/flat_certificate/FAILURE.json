@@ -1,0 +1,5 @@
+{
+  "status": "TECHNICAL_INCOMPLETE",
+  "error": "RuntimeError('PICARD_FAIL')",
+  "traceback": "Traceback (most recent call last):\n  File \"/home/parallels/claude-flat-slice-20261114T055249Z/certify_flat_background.py\", line 147, in <module>\n    try: main()\n         ~~~~^^\n  File \"/home/parallels/claude-flat-slice-20261114T055249Z/certify_flat_background.py\", line 113, in main\n    y, cell = step(y, h, p, k)\n              ~~~~^^^^^^^^^^^^\n  File \"/home/parallels/claude-flat-slice-20261114T055249Z/certify_flat_background.py\", line 79, in step\n    else: raise RuntimeError('PICARD_FAIL')\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: PICARD_FAIL\n"
+}

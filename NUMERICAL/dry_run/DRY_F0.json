@@ -1,0 +1,147 @@
+{
+ "label": "FLOAT EXPLORATORY - REDACTED DRY RUN",
+ "case": "F0",
+ "per_N": {
+  "1000": {
+   "meta": {
+    "s_sing": 1.225,
+    "k": 0.0,
+    "D": 0.8
+   },
+   "background_gates": {
+    "G1_max_constraint": 1.6575007487333314e-14,
+    "G1_pass": true,
+    "finite": true,
+    "T_a": 0.5,
+    "T_b": 2.418706166744948,
+    "Tp_a": 2.3416876048223,
+    "Tp_b": 5.206851816755167,
+    "n_detected": 0,
+    "min_abs_Tp_at_zero": null,
+    "s_sing": 1.225,
+    "sing_ok": true,
+    "G2_pass": true,
+    "a_min": 1.0,
+    "a_max": 1.7131133868870867,
+    "max_abs_Q": 11.800186028066719
+   },
+   "lam_abs_min": 8.053767376005977,
+   "sec_background": 0.02892756462097168,
+   "pair_flags": [
+    {
+     "t_a": 0.0,
+     "t_b": 0.0,
+     "G3_lo": 1.7521355265181472e-13,
+     "G3_hi": 4.1362477021946494e-13,
+     "max_dtheta_steps_ge2": 0.001319894437318947,
+     "first_dtheta_top": 0.21119144451151328,
+     "G6_top_branch_ok": true,
+     "quadrant_ok_mu_min": true,
+     "nu_h_mu_min": 0.0035646220246481294,
+     "nu_h_far": 0.006984798352358736,
+     "sec_per_forward_shoot": 0.002192378044128418,
+     "sec_per_backward_shoot": 0.001956939697265625
+    },
+    {
+     "t_a": 1.0,
+     "t_b": 0.0,
+     "G3_lo": 1.6512890817517505e-13,
+     "G3_hi": 4.1362108068031815e-13,
+     "max_dtheta_steps_ge2": 0.009500248508768072,
+     "first_dtheta_top": 1.7819872473216067,
+     "G6_top_branch_ok": true,
+     "quadrant_ok_mu_min": true,
+     "nu_h_mu_min": 0.0035646220246481294,
+     "nu_h_far": 0.006984798352358736,
+     "sec_per_forward_shoot": 0.002176523208618164,
+     "sec_per_backward_shoot": 0.001920461654663086
+    },
+    {
+     "t_a": 0.03436396445991641,
+     "t_b": 1.0,
+     "G3_lo": 1.7258781026353776e-13,
+     "G3_hi": 4.1346505561828345e-13,
+     "max_dtheta_steps_ge2": 0.0013196986705845681,
+     "first_dtheta_top": 0.14013778272882638,
+     "G6_top_branch_ok": true,
+     "quadrant_ok_mu_min": true,
+     "nu_h_mu_min": 0.0035646220246481294,
+     "nu_h_far": 0.006984798352358736,
+     "sec_per_forward_shoot": 0.0022875070571899414,
+     "sec_per_backward_shoot": 0.0019843578338623047
+    }
+   ]
+  },
+  "2000": {
+   "meta": {
+    "s_sing": 1.225,
+    "k": 0.0,
+    "D": 0.8
+   },
+   "background_gates": {
+    "G1_max_constraint": 6.106226635438361e-15,
+    "G1_pass": true,
+    "finite": true,
+    "T_a": 0.5,
+    "T_b": 2.41870616674492,
+    "Tp_a": 2.3416876048223,
+    "Tp_b": 5.206851816755239,
+    "n_detected": 0,
+    "min_abs_Tp_at_zero": null,
+    "s_sing": 1.225,
+    "sing_ok": true,
+    "G2_pass": true,
+    "a_min": 1.0,
+    "a_max": 1.7131133868870836,
+    "max_abs_Q": 11.800186028066538
+   },
+   "lam_abs_min": 8.053767376006249,
+   "sec_background": 0.03830075263977051,
+   "pair_flags": [
+    {
+     "t_a": 0.0,
+     "t_b": 0.0,
+     "G3_lo": 1.0640748165960485e-14,
+     "G3_hi": 2.5504823073671308e-14,
+     "max_dtheta_steps_ge2": 0.0009036674849731696,
+     "first_dtheta_top": 0.21028777702584556,
+     "G6_top_branch_ok": true,
+     "quadrant_ok_mu_min": true,
+     "nu_h_mu_min": 0.0017823110123240686,
+     "nu_h_far": 0.0034923991761794137,
+     "sec_per_forward_shoot": 0.004455924034118652,
+     "sec_per_backward_shoot": 0.0039119720458984375
+    },
+    {
+     "t_a": 1.0,
+     "t_b": 0.0,
+     "G3_lo": 1.0059649558983504e-14,
+     "G3_hi": 2.5203828913623392e-14,
+     "max_dtheta_steps_ge2": 0.004761958000334188,
+     "first_dtheta_top": 1.7810820130242622,
+     "G6_top_branch_ok": true,
+     "quadrant_ok_mu_min": true,
+     "nu_h_mu_min": 0.0017823110123240686,
+     "nu_h_far": 0.0034923991761794137,
+     "sec_per_forward_shoot": 0.004430532455444336,
+     "sec_per_backward_shoot": 0.0039272308349609375
+    },
+    {
+     "t_a": 0.03436396445991641,
+     "t_b": 1.0,
+     "G3_lo": 1.0452134589696242e-14,
+     "G3_hi": 2.5103325058954178e-14,
+     "max_dtheta_steps_ge2": 0.0009028884515163149,
+     "first_dtheta_top": 0.13923489427661595,
+     "G6_top_branch_ok": true,
+     "quadrant_ok_mu_min": true,
+     "nu_h_mu_min": 0.0017823110123240686,
+     "nu_h_far": 0.0034923991761794137,
+     "sec_per_forward_shoot": 0.00438082218170166,
+     "sec_per_backward_shoot": 0.0037124156951904297
+    }
+   ]
+  }
+ },
+ "elapsed_s": 0.12601184844970703
+}

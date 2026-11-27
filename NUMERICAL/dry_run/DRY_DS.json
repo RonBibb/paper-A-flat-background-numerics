@@ -1,0 +1,121 @@
+{
+ "label": "FLOAT EXPLORATORY - REDACTED DRY RUN",
+ "case": "DS",
+ "per_N": {
+  "1000": {
+   "meta": {
+    "k": 0.0003268413374591522,
+    "D": 1.9975671977538616,
+    "F2_at_D": -7.420703110820603e-06,
+    "s_sing": null
+   },
+   "background_gates": {
+    "G1_max_constraint": 9.500401854959484e-15,
+    "G1_pass": true,
+    "finite": true,
+    "T_a": -0.009891341609499366,
+    "T_b": 0.021612811537392303,
+    "Tp_a": 0.0010290874967309668,
+    "Tp_b": 0.12342388620607969,
+    "n_detected": 1,
+    "min_abs_Tp_at_zero": 0.03508696877072665,
+    "s_sing": null,
+    "sing_ok": true,
+    "G2_pass": true,
+    "a_min": 0.13511106384771648,
+    "a_max": 1.0,
+    "max_abs_Q": 0.4822396563086195
+   },
+   "lam_abs_min": 2.0,
+   "sec_background": 0.19623780250549316,
+   "pair_flags": [
+    {
+     "t_a": 1.0,
+     "t_b": 1.0,
+     "G3_lo": 1.5811375089643774e-14,
+     "G3_hi": 7.219627488718224e-13,
+     "max_dtheta_steps_ge2": 0.007699340726779358,
+     "first_dtheta_top": 0.000580207061937621,
+     "G6_top_branch_ok": true,
+     "quadrant_ok_mu_min": true,
+     "nu_h_mu_min": 0.02096140873419414,
+     "nu_h_far": 0.059174110623177574,
+     "sec_per_forward_shoot": 0.002222299575805664,
+     "sec_per_backward_shoot": 0.001966238021850586
+    },
+    {
+     "t_a": 0.0,
+     "t_b": 0.0,
+     "G3_lo": 1.5811227708880855e-14,
+     "G3_hi": 7.126104595956375e-13,
+     "max_dtheta_steps_ge2": 0.12985090054167506,
+     "first_dtheta_top": 0.13249224856846528,
+     "G6_top_branch_ok": true,
+     "quadrant_ok_mu_min": true,
+     "nu_h_mu_min": 0.02096140873419414,
+     "nu_h_far": 0.059174110623177574,
+     "sec_per_forward_shoot": 0.0021648406982421875,
+     "sec_per_backward_shoot": 0.0019123554229736328
+    }
+   ]
+  },
+  "2000": {
+   "meta": {
+    "k": 0.0003268413374591522,
+    "D": 1.9975671977538616,
+    "F2_at_D": -7.420703110820603e-06,
+    "s_sing": null
+   },
+   "background_gates": {
+    "G1_max_constraint": 5.835468879376795e-15,
+    "G1_pass": true,
+    "finite": true,
+    "T_a": -0.009891341609499366,
+    "T_b": 0.021612811537921064,
+    "Tp_a": 0.0010290874967309668,
+    "Tp_b": 0.12342388620826594,
+    "n_detected": 1,
+    "min_abs_Tp_at_zero": 0.03508696877123864,
+    "s_sing": null,
+    "sing_ok": true,
+    "G2_pass": true,
+    "a_min": 0.13511106384771576,
+    "a_max": 1.0,
+    "max_abs_Q": 0.48223965630865073
+   },
+   "lam_abs_min": 2.0,
+   "sec_background": 0.20582294464111328,
+   "pair_flags": [
+    {
+     "t_a": 1.0,
+     "t_b": 1.0,
+     "G3_lo": 9.958461091895004e-16,
+     "G3_hi": 4.524614020742539e-14,
+     "max_dtheta_steps_ge2": 0.00384972078867607,
+     "first_dtheta_top": 0.00029214860254289654,
+     "G6_top_branch_ok": true,
+     "quadrant_ok_mu_min": true,
+     "nu_h_mu_min": 0.010480704367097127,
+     "nu_h_far": 0.029587055311588947,
+     "sec_per_forward_shoot": 0.004338264465332031,
+     "sec_per_backward_shoot": 0.003772735595703125
+    },
+    {
+     "t_a": 0.0,
+     "t_b": 0.0,
+     "G3_lo": 9.95829604065101e-16,
+     "G3_hi": 4.465060417840081e-14,
+     "max_dtheta_steps_ge2": 0.06619933253315032,
+     "first_dtheta_top": 0.06629291603560185,
+     "G6_top_branch_ok": true,
+     "quadrant_ok_mu_min": true,
+     "nu_h_mu_min": 0.010480704367097127,
+     "nu_h_far": 0.029587055311588947,
+     "sec_per_forward_shoot": 0.004277229309082031,
+     "sec_per_backward_shoot": 0.0038979053497314453
+    }
+   ]
+  }
+ },
+ "elapsed_s": 0.4412992000579834
+}

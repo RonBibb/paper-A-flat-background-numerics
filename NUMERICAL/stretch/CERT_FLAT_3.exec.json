@@ -1,0 +1,4 @@
+{"job": "CERT_FLAT_3", "source": "certify_flat_background.py", "source_sha256": "e990ccf87bf99ba6f137dcc7befba1dba5c01f58ce5119be0f40f098b2fa8b9c",
+ "interpreter": "PYTHONPATH=~/research-runtimes/protocol406-python-flint-0.9.0 /usr/bin/python3.14 -s",
+ "host": "mac-studio-linux-research", "stage": "/home/parallels/claude-flat-slice-20261114T055249Z", "start_utc": "2026-11-14T07:07:08Z", "end_utc": "2026-11-14T07:07:18Z",
+ "exit_code": 0, "elapsed_s": 9.585, "label": "OUTWARD ARB ARITHMETIC (python-flint 0.9.0); background predicates only"}
